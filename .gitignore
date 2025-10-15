@@ -1,0 +1,16 @@
+# Ignore uploaded files
+uploads/nic/*
+uploads/profile/*
+!uploads/nic/.gitkeep
+!uploads/profile/.gitkeep
+
+# Ignore IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
