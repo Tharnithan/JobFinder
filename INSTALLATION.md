@@ -91,7 +91,9 @@ If you loaded the sample data, you can use these test accounts:
 3. **NIC Verification:**
    - Go to "Dashboard"
    - Click "Submit NIC"
-   - Enter NIC number (format: 199912345678 or 123456789V)
+   - Enter NIC number in valid format:
+     - New format: 12 digits (e.g., 199912345678)
+     - Old format: 9 digits + V/X (e.g., 123456789V)
    - Upload front and back images (any JPG/PNG)
    - Submit for verification
 

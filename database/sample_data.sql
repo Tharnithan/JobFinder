@@ -1,5 +1,7 @@
 -- Sample test data for JobFinder database
 -- Run this after creating the database schema
+-- NOTE: All test accounts use the same password hash for convenience in testing
+-- In production, each user should have unique password hashes
 
 USE jobfinder;
 
@@ -7,7 +9,7 @@ USE jobfinder;
 INSERT INTO users (username, email, password, user_type, full_name, phone, is_verified) VALUES
 ('john_student', 'john@student.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'student', 'John Doe', '0771234567', 1),
 ('jane_student', 'jane@student.com', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'student', 'Jane Smith', '0777654321', 1);
--- Password for both: password
+-- Password for both test accounts: password
 
 -- Insert sample employers
 INSERT INTO users (username, email, password, user_type, full_name, phone, is_verified) VALUES

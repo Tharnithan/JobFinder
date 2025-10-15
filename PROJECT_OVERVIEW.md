@@ -20,7 +20,8 @@ A web-based part-time job portal designed for university students to discover em
 ### 2. Student Features
 - **Profile Management:** Personal and academic information
 - **NIC Verification:** Upload and verify National Identity Card
-  - Accepts old format (9 digits + V/X) and new format (12 digits)
+  - Accepts old format: 9 digits + V/X (e.g., 123456789V)
+  - Accepts new format: 12 digits (e.g., 199912345678)
   - File upload with validation (JPG, PNG, PDF)
   - Verification status tracking (pending, verified, rejected)
 - **Bank Verification:** Secure bank account details submission
